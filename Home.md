@@ -1,1 +1,4 @@
-Welcome to the CryptoVis [wiki](https://drive.google.com/drive/folders/1WgEbfgGBM0IoIcXuWMr1MlmvL5_fcA05?usp=sharing)!
+Welcome to the CryptoVis wiki!
+* [Project Proposal](https://github.com/will33/crytovis2/wiki/Project-Proposal)
+* [Project Report](https://github.com/will33/crytovis2/wiki/Project-Report)
+* [Project Demo](https://github.com/will33/crytovis2/wiki/Project-Demo)
